@@ -1,0 +1,2 @@
+# -Mauli-E-commerce-Dashboard-Sales-Profitability-Customer-Insights-Power-BI-
+Created an E-commerce Sales Dashboard in Power BI to analyze sales, profit, and customer behavior across states, categories, and payment modes. Highlighted key insights such as Maharashtra as the top state, Clothing (62.6%) as the leading category, and COD (43.7%) as the most used payment mode, enabling data-driven business decisions.
